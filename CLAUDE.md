@@ -20,8 +20,9 @@ the four files are its split, unchanged.
 
 Implemented 2026-11-21: PBI-T-01, -03..-09 (ledger and deviations in `specs/tasks.md`, measurements
 in `specs/poc.md`). Fixed test-first on 2026-11-28: the format pane's chart list grouped by family
-(PBI-REQ-002) and selection on date dimensions (PBI-REQ-008). Open: PBI-T-02 in Power BI Desktop and
-the service; PBI-T-10 (sample `.pbix`, `v0.1.0`), both need Power BI Desktop and the user.
+(PBI-REQ-002) and selection on date dimensions (PBI-REQ-008). `v0.1.0` released 2026-11-28. Open:
+PBI-T-02 in Power BI Desktop and the service; saving the sample report as `samples/silverpoint-sample.pbix`
+(PBI-D6: only Desktop writes the embedded visual), both need Power BI Desktop and the user.
 
 Commands, in CI order: `npm run check`, `npm run typecheck`, `npm run lint`, `npm test` (Vitest, see
 PBI-D1), `npm run audit` (packages `dist/*.pbiviz`), `npm run e2e` (unpacks that `.pbiviz` into
@@ -35,6 +36,9 @@ Code map: `src/draw.ts` (host-free plan of one update, unit-tested with the real
 `src/mapping.ts` (data view → rows, positional role assignment, `rowIndex`), `src/state.ts` and
 `src/formatting.ts` (format pane), `src/visual.ts` (the host glue, covered only by e2e).
 
+- `samples/samples.json` is the sample report's definition; `samples/README.md` must name the same
+  fields in the same order (`test/samples.test.ts`). Never hand-write a `.pbix` or a PBIP's
+  `resourcePackages`.
 - `vendor/` is written only by `scripts/vendor.mjs`; `capabilities.json`, `src/roles.generated.ts`
   and `stringResources/` only by `scripts/make-capabilities.ts`. Spanish strings: `locales/es.json`.
 

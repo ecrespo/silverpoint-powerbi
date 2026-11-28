@@ -13,7 +13,7 @@
 - [x] **PBI-T-07** Selection. *PBI-REQ-008*
 - [x] **PBI-T-08** Localisation, keyed on the host catalog's stable ids (silverpoint OQ-H4: hosts translate); a test fails when a key of the pinned catalog has no `en` or `es` string. *PBI-REQ-013*
 - [x] **PBI-T-09** The harness tests (recorded data views, keyboard), the kit, the audit. *PBI-REQ-014, H-4, H-5*
-- [ ] **PBI-T-10** README with a sample `.pbix`; release `0.1.0` (`.pbiviz` attached).
+- [ ] **PBI-T-10** README with a sample `.pbix`; release `0.1.0` (`.pbiviz` attached). *Released; the sample's data, definition and walkthrough done; the `.pbix` is saved in Desktop (PBI-D6).*
 
 ## Open questions
 
@@ -75,7 +75,22 @@ it runs `npm audit --audit-level=high` and every CI step, then creates the relea
 installed `powerbi-visuals-api`. Dependencies: Vitest 5, `happy-dom` removed (unused), `uuid` ^11.1.1
 under `sockjs` through `overrides`; `npm audit`: 0.
 
+### PBI-T-10 (2026-11-28)
+
+- `v0.1.0` released from `main` (`release.yml`): the `.pbiviz`, certification audit and every check.
+- The sample report is defined in `samples/samples.json` (three pages: `bar-chart`, `line-chart` over
+  a date dimension, `parallel-coordinates-chart`) over `samples/data/*.csv`, with the walkthrough in
+  `samples/README.md`. `test/samples.test.ts` feeds each page through `plan()` with the real engine
+  and checks the walkthrough names the same fields in the same order.
+- **PBI-D6 — the `.pbix` is built in Power BI Desktop, not generated.** A `.pbix` (or a PBIP with
+  the visual) embeds the imported `.pbiviz` package, which only Desktop serialises (Microsoft:
+  RegisteredResources edits are "supported only for resources already registered by Power BI
+  Desktop"). `release.yml` attaches `samples/*.pbix` once committed.
+- `@silverpoint/embed` is on npm (0.11.0, 0.11.1; signed, SLSA provenance); not 0.10.1, the version
+  pinned here. Moving to it is PBI-D2's follow-up.
+
 ### Open
 
-- PBI-T-02's Desktop half (`specs/poc.md`), and PBI-T-10: a sample `.pbix`, and the tag `v0.1.0` on `main`.
+- PBI-T-02's Desktop half (`specs/poc.md`); saving `samples/silverpoint-sample.pbix` in Power BI
+  Desktop (`samples/README.md`) and attaching it to `v0.1.0`.
 

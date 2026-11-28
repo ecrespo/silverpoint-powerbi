@@ -1,0 +1,27 @@
+[
+  {
+    "page": "Sales by region",
+    "chart": "bar-chart",
+    "data": "sales-by-region.csv",
+    "categories": ["Region"],
+    "values": ["Sales", "Target"],
+    "objects": { "view": { "title": "Sales against target, by region" } }
+  },
+  {
+    "page": "Daily visits",
+    "chart": "line-chart",
+    "data": "daily-visits.csv",
+    "categories": ["Day"],
+    "values": ["Visits", "Baseline"],
+    "dates": ["Day"],
+    "objects": { "view": { "title": "Visits per day, February 2026" }, "oLineChart": { "curve": "monotone" } }
+  },
+  {
+    "page": "Car models",
+    "chart": "parallel-coordinates-chart",
+    "data": "cars.csv",
+    "categories": ["Model"],
+    "values": ["Mass", "Price", "Power", "Range"],
+    "objects": { "view": { "title": "Eight car models on four measures" } }
+  }
+]
