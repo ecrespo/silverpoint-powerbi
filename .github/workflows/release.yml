@@ -1,0 +1,57 @@
+# PBI-T-10: a tag vX.Y.Z on a commit of main packages the visual (with the certification audit),
+# runs every CI check against that package, and attaches the .pbiviz to the GitHub release.
+#   git checkout main && git pull && git tag v0.1.0 && git push origin v0.1.0
+name: release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: The tag is on main
+        run: |
+          git fetch origin main
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main || { echo "::error::$GITHUB_REF_NAME is not a commit of main"; exit 1; }
+      - name: The tag is the package version
+        run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - run: npm run check
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      # PBI-Art. 1: the certification audit packages the .pbiviz that is released.
+      - run: npm run audit
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+      - name: Release with the .pbiviz attached
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          line=$(node -p "require('./package.json').silverpoint.line")
+          engine=$(node -p "require('./package.json').silverpoint.engine")
+          cat > notes.md <<EOF
+          silverpoint visual for Power BI, drawing with silverpoint ${line} (\`@silverpoint/embed\` ${engine}, the \`full\` build).
+
+          Import the attached \`.pbiviz\` in Power BI: *Visualizations → … → Import a visual from a file*.
+          Passed: \`pbiviz package --certification-audit\` (no external requests), eslint-plugin-powerbi-visuals,
+          the unit and harness tests, and silverpoint's conformance kit against the engine inside the package.
+          EOF
+          gh release create "$GITHUB_REF_NAME" dist/*.pbiviz --title "$GITHUB_REF_NAME" --notes-file notes.md --verify-tag

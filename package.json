@@ -1,0 +1,44 @@
+{
+  "name": "silverpoint-powerbi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Power BI custom visual that draws silverpoint charts.",
+  "license": "MIT",
+  "silverpoint": {
+    "line": "0.10",
+    "engine": "0.10.1"
+  },
+  "scripts": {
+    "pbiviz": "pbiviz",
+    "start": "pbiviz start",
+    "generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-capabilities.ts",
+    "check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-capabilities.ts --check && node scripts/vendor.mjs --check",
+    "package": "pbiviz package",
+    "audit": "pbiviz package --certification-audit",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "e2e": "node scripts/harness.mjs && playwright test",
+    "harness": "node scripts/harness.mjs"
+  },
+  "dependencies": {
+    "powerbi-visuals-utils-formattingmodel": "6.0.4"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.8.0",
+    "eslint": "^9.11.1",
+    "eslint-plugin-powerbi-visuals": "^1.0.0",
+    "powerbi-visuals-api": "5.11.1",
+    "powerbi-visuals-tools": "7.2.1",
+    "typescript": "5.5.4",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "sockjs": {
+      "uuid": "^11.1.1"
+    }
+  }
+}

@@ -1,0 +1,1533 @@
+{
+  "dataRoles": [
+    {
+      "displayNameKey": "ui.well.categories",
+      "displayName": "Categories",
+      "name": "categories",
+      "kind": "Grouping"
+    },
+    {
+      "displayNameKey": "ui.well.values",
+      "displayName": "Values",
+      "name": "values",
+      "kind": "Measure"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "table": {
+        "rows": {
+          "select": [
+            {
+              "for": {
+                "in": "categories"
+              }
+            },
+            {
+              "for": {
+                "in": "values"
+              }
+            }
+          ],
+          "dataReductionAlgorithm": {
+            "top": {
+              "count": 10000
+            }
+          }
+        }
+      }
+    }
+  ],
+  "objects": {
+    "chart": {
+      "displayNameKey": "ui.card.chart",
+      "displayName": "Chart",
+      "properties": {
+        "chartType": {
+          "displayNameKey": "ui.card.chartType",
+          "displayName": "Chart type",
+          "type": {
+            "enumeration": [
+              {
+                "value": "bar-chart",
+                "displayNameKey": "chart.bar-chart",
+                "displayName": "Bars · Bar chart"
+              },
+              {
+                "value": "bullet-chart",
+                "displayNameKey": "chart.bullet-chart",
+                "displayName": "Bars · Bullet chart"
+              },
+              {
+                "value": "candlestick-chart",
+                "displayNameKey": "chart.candlestick-chart",
+                "displayName": "Bars · Candlestick chart"
+              },
+              {
+                "value": "composed-chart",
+                "displayNameKey": "chart.composed-chart",
+                "displayName": "Bars · Composed chart"
+              },
+              {
+                "value": "funnel-chart",
+                "displayNameKey": "chart.funnel-chart",
+                "displayName": "Bars · Funnel chart"
+              },
+              {
+                "value": "pyramid-chart",
+                "displayNameKey": "chart.pyramid-chart",
+                "displayName": "Bars · Pyramid chart"
+              },
+              {
+                "value": "stacked-bar-chart",
+                "displayNameKey": "chart.stacked-bar-chart",
+                "displayName": "Bars · Stacked bar chart"
+              },
+              {
+                "value": "waterfall-chart",
+                "displayNameKey": "chart.waterfall-chart",
+                "displayName": "Bars · Waterfall chart"
+              },
+              {
+                "value": "kpi-card",
+                "displayNameKey": "chart.kpi-card",
+                "displayName": "Lines · KPI card"
+              },
+              {
+                "value": "line-chart",
+                "displayNameKey": "chart.line-chart",
+                "displayName": "Lines · Line chart"
+              },
+              {
+                "value": "step-chart",
+                "displayNameKey": "chart.step-chart",
+                "displayName": "Lines · Step chart"
+              },
+              {
+                "value": "area-chart",
+                "displayNameKey": "chart.area-chart",
+                "displayName": "Areas · Area chart"
+              },
+              {
+                "value": "range-band-chart",
+                "displayNameKey": "chart.range-band-chart",
+                "displayName": "Areas · Range band chart"
+              },
+              {
+                "value": "stream-chart",
+                "displayNameKey": "chart.stream-chart",
+                "displayName": "Areas · Stream chart"
+              },
+              {
+                "value": "activity-grid",
+                "displayNameKey": "chart.activity-grid",
+                "displayName": "Points grids · Activity grid"
+              },
+              {
+                "value": "bubble-chart",
+                "displayNameKey": "chart.bubble-chart",
+                "displayName": "Points grids · Bubble chart"
+              },
+              {
+                "value": "heatmap-chart",
+                "displayNameKey": "chart.heatmap-chart",
+                "displayName": "Points grids · Heatmap chart"
+              },
+              {
+                "value": "scatter-chart",
+                "displayNameKey": "chart.scatter-chart",
+                "displayName": "Points grids · Scatter chart"
+              },
+              {
+                "value": "coxcomb-chart",
+                "displayNameKey": "chart.coxcomb-chart",
+                "displayName": "Radial · Coxcomb chart"
+              },
+              {
+                "value": "donut-chart",
+                "displayNameKey": "chart.donut-chart",
+                "displayName": "Radial · Donut chart"
+              },
+              {
+                "value": "gauge-arc",
+                "displayNameKey": "chart.gauge-arc",
+                "displayName": "Radial · Gauge arc"
+              },
+              {
+                "value": "meter-chart",
+                "displayNameKey": "chart.meter-chart",
+                "displayName": "Radial · Meter chart"
+              },
+              {
+                "value": "polar-bar-chart",
+                "displayNameKey": "chart.polar-bar-chart",
+                "displayName": "Radial · Polar bar chart"
+              },
+              {
+                "value": "radar-chart",
+                "displayNameKey": "chart.radar-chart",
+                "displayName": "Radial · Radar chart"
+              },
+              {
+                "value": "radial-arc-group",
+                "displayNameKey": "chart.radial-arc-group",
+                "displayName": "Radial · Radial arc group"
+              },
+              {
+                "value": "radial-rings",
+                "displayNameKey": "chart.radial-rings",
+                "displayName": "Radial · Radial rings"
+              },
+              {
+                "value": "wind-rose",
+                "displayNameKey": "chart.wind-rose",
+                "displayName": "Radial · Wind rose"
+              },
+              {
+                "value": "beeswarm-chart",
+                "displayNameKey": "chart.beeswarm-chart",
+                "displayName": "Distributions comparisons · Beeswarm chart"
+              },
+              {
+                "value": "box-plot-chart",
+                "displayNameKey": "chart.box-plot-chart",
+                "displayName": "Distributions comparisons · Box plot chart"
+              },
+              {
+                "value": "bump-chart",
+                "displayNameKey": "chart.bump-chart",
+                "displayName": "Distributions comparisons · Bump chart"
+              },
+              {
+                "value": "connected-scatter-chart",
+                "displayNameKey": "chart.connected-scatter-chart",
+                "displayName": "Distributions comparisons · Connected scatter chart"
+              },
+              {
+                "value": "diverging-bar-chart",
+                "displayNameKey": "chart.diverging-bar-chart",
+                "displayName": "Distributions comparisons · Diverging bar chart"
+              },
+              {
+                "value": "dumbbell-chart",
+                "displayNameKey": "chart.dumbbell-chart",
+                "displayName": "Distributions comparisons · Dumbbell chart"
+              },
+              {
+                "value": "ecdf-chart",
+                "displayNameKey": "chart.ecdf-chart",
+                "displayName": "Distributions comparisons · ECDF chart"
+              },
+              {
+                "value": "error-bar-chart",
+                "displayNameKey": "chart.error-bar-chart",
+                "displayName": "Distributions comparisons · Error bar chart"
+              },
+              {
+                "value": "histogram-chart",
+                "displayNameKey": "chart.histogram-chart",
+                "displayName": "Distributions comparisons · Histogram chart"
+              },
+              {
+                "value": "interval-chart",
+                "displayNameKey": "chart.interval-chart",
+                "displayName": "Distributions comparisons · Interval chart"
+              },
+              {
+                "value": "lollipop-chart",
+                "displayNameKey": "chart.lollipop-chart",
+                "displayName": "Distributions comparisons · Lollipop chart"
+              },
+              {
+                "value": "ridgeline-chart",
+                "displayNameKey": "chart.ridgeline-chart",
+                "displayName": "Distributions comparisons · Ridgeline chart"
+              },
+              {
+                "value": "slope-chart",
+                "displayNameKey": "chart.slope-chart",
+                "displayName": "Distributions comparisons · Slope chart"
+              },
+              {
+                "value": "violin-chart",
+                "displayNameKey": "chart.violin-chart",
+                "displayName": "Distributions comparisons · Violin chart"
+              },
+              {
+                "value": "marimekko-chart",
+                "displayNameKey": "chart.marimekko-chart",
+                "displayName": "Hierarchies dimensions · Marimekko chart"
+              },
+              {
+                "value": "parallel-coordinates-chart",
+                "displayNameKey": "chart.parallel-coordinates-chart",
+                "displayName": "Hierarchies dimensions · Parallel coordinates chart"
+              },
+              {
+                "value": "polar-line-chart",
+                "displayNameKey": "chart.polar-line-chart",
+                "displayName": "Hierarchies dimensions · Polar line chart"
+              },
+              {
+                "value": "polar-scatter-chart",
+                "displayNameKey": "chart.polar-scatter-chart",
+                "displayName": "Hierarchies dimensions · Polar scatter chart"
+              },
+              {
+                "value": "squarified-treemap",
+                "displayNameKey": "chart.squarified-treemap",
+                "displayName": "Hierarchies dimensions · Squarified treemap"
+              },
+              {
+                "value": "sunburst-chart",
+                "displayNameKey": "chart.sunburst-chart",
+                "displayName": "Hierarchies dimensions · Sunburst chart"
+              },
+              {
+                "value": "tree-chart",
+                "displayNameKey": "chart.tree-chart",
+                "displayName": "Hierarchies dimensions · Tree chart"
+              },
+              {
+                "value": "waffle-chart",
+                "displayNameKey": "chart.waffle-chart",
+                "displayName": "Hierarchies dimensions · Waffle chart"
+              },
+              {
+                "value": "chord-ring",
+                "displayNameKey": "chart.chord-ring",
+                "displayName": "Flows · Chord ring"
+              },
+              {
+                "value": "sankey-chart",
+                "displayNameKey": "chart.sankey-chart",
+                "displayName": "Flows · Sankey chart"
+              },
+              {
+                "value": "contour-chart",
+                "displayNameKey": "chart.contour-chart",
+                "displayName": "Fields networks · Contour chart"
+              },
+              {
+                "value": "delaunay-chart",
+                "displayNameKey": "chart.delaunay-chart",
+                "displayName": "Fields networks · Delaunay chart"
+              },
+              {
+                "value": "density-bin-chart",
+                "displayNameKey": "chart.density-bin-chart",
+                "displayName": "Fields networks · Density bin chart"
+              },
+              {
+                "value": "network-chart",
+                "displayNameKey": "chart.network-chart",
+                "displayName": "Fields networks · Network chart"
+              },
+              {
+                "value": "vector-field-chart",
+                "displayNameKey": "chart.vector-field-chart",
+                "displayName": "Fields networks · Vector field chart"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "view": {
+      "displayNameKey": "ui.card.view",
+      "displayName": "View",
+      "properties": {
+        "title": {
+          "displayNameKey": "option.title",
+          "displayName": "Title",
+          "type": {
+            "text": true
+          }
+        },
+        "description": {
+          "displayNameKey": "option.description",
+          "displayName": "Description",
+          "type": {
+            "text": true
+          }
+        },
+        "dataTable": {
+          "displayNameKey": "option.dataTable",
+          "displayName": "Data table",
+          "type": {
+            "enumeration": [
+              {
+                "value": "visible",
+                "displayNameKey": "value.visible",
+                "displayName": "Visible"
+              },
+              {
+                "value": "hidden",
+                "displayNameKey": "value.hidden",
+                "displayName": "Hidden"
+              },
+              {
+                "value": "none",
+                "displayNameKey": "value.none",
+                "displayName": "None"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "appearance": {
+      "displayNameKey": "ui.card.appearance",
+      "displayName": "Appearance",
+      "properties": {
+        "ground": {
+          "displayNameKey": "ui.appearance.ground",
+          "displayName": "Ground",
+          "type": {
+            "enumeration": [
+              {
+                "value": "auto",
+                "displayNameKey": "ui.default",
+                "displayName": "Default"
+              },
+              {
+                "value": "silverpoint",
+                "displayNameKey": "ground.silverpoint",
+                "displayName": "Silverpoint"
+              },
+              {
+                "value": "cyanotype",
+                "displayNameKey": "ground.cyanotype",
+                "displayName": "Cyanotype"
+              }
+            ]
+          }
+        },
+        "substrate": {
+          "displayNameKey": "ui.appearance.substrate",
+          "displayName": "Substrate",
+          "type": {
+            "enumeration": [
+              {
+                "value": "auto",
+                "displayNameKey": "ui.default",
+                "displayName": "Default"
+              },
+              {
+                "value": "cream",
+                "displayNameKey": "substrate.cream",
+                "displayName": "Cream"
+              },
+              {
+                "value": "green",
+                "displayNameKey": "substrate.green",
+                "displayName": "Green"
+              },
+              {
+                "value": "blue",
+                "displayNameKey": "substrate.blue",
+                "displayName": "Blue"
+              },
+              {
+                "value": "ochre",
+                "displayNameKey": "substrate.ochre",
+                "displayName": "Ochre"
+              },
+              {
+                "value": "prussian",
+                "displayNameKey": "substrate.prussian",
+                "displayName": "Prussian"
+              }
+            ]
+          }
+        },
+        "mode": {
+          "displayNameKey": "ui.appearance.mode",
+          "displayName": "Mode",
+          "type": {
+            "enumeration": [
+              {
+                "value": "auto",
+                "displayNameKey": "ui.default",
+                "displayName": "Default"
+              },
+              {
+                "value": "ink",
+                "displayNameKey": "mode.ink",
+                "displayName": "Ink"
+              },
+              {
+                "value": "precision",
+                "displayNameKey": "mode.precision",
+                "displayName": "Precision"
+              }
+            ]
+          }
+        },
+        "palette": {
+          "displayNameKey": "ui.appearance.palette",
+          "displayName": "Palette",
+          "type": {
+            "enumeration": [
+              {
+                "value": "auto",
+                "displayNameKey": "ui.default",
+                "displayName": "Default"
+              },
+              {
+                "value": "silverpoint",
+                "displayNameKey": "palette.silverpoint",
+                "displayName": "Silverpoint"
+              },
+              {
+                "value": "sanguine",
+                "displayNameKey": "palette.sanguine",
+                "displayName": "Sanguine"
+              },
+              {
+                "value": "sepia",
+                "displayNameKey": "palette.sepia",
+                "displayName": "Sepia"
+              },
+              {
+                "value": "ironGall",
+                "displayNameKey": "palette.ironGall",
+                "displayName": "Iron gall"
+              },
+              {
+                "value": "verdigris",
+                "displayNameKey": "palette.verdigris",
+                "displayName": "Verdigris"
+              },
+              {
+                "value": "indigo",
+                "displayNameKey": "palette.indigo",
+                "displayName": "Indigo"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oBarChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Bar chart options",
+      "properties": {
+        "orientation": {
+          "displayNameKey": "option.orientation",
+          "displayName": "Orientation",
+          "type": {
+            "enumeration": [
+              {
+                "value": "columns",
+                "displayNameKey": "value.columns",
+                "displayName": "Columns"
+              },
+              {
+                "value": "rows",
+                "displayNameKey": "value.rows",
+                "displayName": "Rows"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oBulletChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Bullet chart options",
+      "properties": {}
+    },
+    "oCandlestickChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Candlestick chart options",
+      "properties": {}
+    },
+    "oComposedChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Composed chart options",
+      "properties": {
+        "showLine": {
+          "displayNameKey": "option.showLine",
+          "displayName": "Show line",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    },
+    "oFunnelChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Funnel chart options",
+      "properties": {}
+    },
+    "oPyramidChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Pyramid chart options",
+      "properties": {}
+    },
+    "oStackedBarChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Stacked bar chart options",
+      "properties": {}
+    },
+    "oWaterfallChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Waterfall chart options",
+      "properties": {}
+    },
+    "oKpiCard": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "KPI card options",
+      "properties": {
+        "metric": {
+          "displayNameKey": "option.metric",
+          "displayName": "Metric",
+          "type": {
+            "text": true
+          }
+        },
+        "delta": {
+          "displayNameKey": "option.delta",
+          "displayName": "Delta",
+          "type": {
+            "text": true
+          }
+        },
+        "deltaTone": {
+          "displayNameKey": "option.deltaTone",
+          "displayName": "Delta tone",
+          "type": {
+            "enumeration": [
+              {
+                "value": "up",
+                "displayNameKey": "value.up",
+                "displayName": "Up"
+              },
+              {
+                "value": "down",
+                "displayNameKey": "value.down",
+                "displayName": "Down"
+              },
+              {
+                "value": "flat",
+                "displayNameKey": "value.flat",
+                "displayName": "Flat"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oLineChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Line chart options",
+      "properties": {
+        "curve": {
+          "displayNameKey": "option.curve",
+          "displayName": "Curve",
+          "type": {
+            "enumeration": [
+              {
+                "value": "monotone",
+                "displayNameKey": "value.monotone",
+                "displayName": "Monotone"
+              },
+              {
+                "value": "linear",
+                "displayNameKey": "value.linear",
+                "displayName": "Linear"
+              },
+              {
+                "value": "natural",
+                "displayNameKey": "value.natural",
+                "displayName": "Natural"
+              },
+              {
+                "value": "step",
+                "displayNameKey": "value.step",
+                "displayName": "Step"
+              }
+            ]
+          }
+        },
+        "series": {
+          "displayNameKey": "option.series",
+          "displayName": "Series",
+          "type": {
+            "enumeration": [
+              {
+                "value": "all",
+                "displayNameKey": "value.all",
+                "displayName": "All"
+              },
+              {
+                "value": "primary",
+                "displayNameKey": "value.primary",
+                "displayName": "Primary"
+              }
+            ]
+          }
+        },
+        "connectNulls": {
+          "displayNameKey": "option.connectNulls",
+          "displayName": "Connect nulls",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    },
+    "oStepChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Step chart options",
+      "properties": {
+        "step": {
+          "displayNameKey": "option.step",
+          "displayName": "Step",
+          "type": {
+            "enumeration": [
+              {
+                "value": "after",
+                "displayNameKey": "value.after",
+                "displayName": "After"
+              },
+              {
+                "value": "before",
+                "displayNameKey": "value.before",
+                "displayName": "Before"
+              },
+              {
+                "value": "middle",
+                "displayNameKey": "value.middle",
+                "displayName": "Middle"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oAreaChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Area chart options",
+      "properties": {
+        "curve": {
+          "displayNameKey": "option.curve",
+          "displayName": "Curve",
+          "type": {
+            "enumeration": [
+              {
+                "value": "monotone",
+                "displayNameKey": "value.monotone",
+                "displayName": "Monotone"
+              },
+              {
+                "value": "linear",
+                "displayNameKey": "value.linear",
+                "displayName": "Linear"
+              },
+              {
+                "value": "natural",
+                "displayNameKey": "value.natural",
+                "displayName": "Natural"
+              },
+              {
+                "value": "step",
+                "displayNameKey": "value.step",
+                "displayName": "Step"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oRangeBandChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Range band chart options",
+      "properties": {}
+    },
+    "oStreamChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Stream chart options",
+      "properties": {
+        "stacked": {
+          "displayNameKey": "option.stacked",
+          "displayName": "Stacked",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    },
+    "oActivityGrid": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Activity grid options",
+      "properties": {
+        "weeks": {
+          "displayNameKey": "option.weeks",
+          "displayName": "Weeks",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oBubbleChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Bubble chart options",
+      "properties": {}
+    },
+    "oHeatmapChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Heatmap chart options",
+      "properties": {
+        "scaleMax": {
+          "displayNameKey": "option.scaleMax",
+          "displayName": "Scale max",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oScatterChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Scatter chart options",
+      "properties": {}
+    },
+    "oCoxcombChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Coxcomb chart options",
+      "properties": {
+        "startAngle": {
+          "displayNameKey": "option.startAngle",
+          "displayName": "Start angle",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oDonutChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Donut chart options",
+      "properties": {
+        "centerValue": {
+          "displayNameKey": "option.centerValue",
+          "displayName": "Center value",
+          "type": {
+            "text": true
+          }
+        },
+        "centerLabel": {
+          "displayNameKey": "option.centerLabel",
+          "displayName": "Center label",
+          "type": {
+            "text": true
+          }
+        },
+        "legend": {
+          "displayNameKey": "option.legend",
+          "displayName": "Legend",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    },
+    "oGaugeArc": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Gauge arc options",
+      "properties": {
+        "caption": {
+          "displayNameKey": "option.caption",
+          "displayName": "Caption",
+          "type": {
+            "text": true
+          }
+        },
+        "readout": {
+          "displayNameKey": "option.readout",
+          "displayName": "Readout",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oMeterChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Meter chart options",
+      "properties": {
+        "caption": {
+          "displayNameKey": "option.caption",
+          "displayName": "Caption",
+          "type": {
+            "text": true
+          }
+        },
+        "readout": {
+          "displayNameKey": "option.readout",
+          "displayName": "Readout",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oPolarBarChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Polar bar chart options",
+      "properties": {}
+    },
+    "oRadarChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Radar chart options",
+      "properties": {}
+    },
+    "oRadialArcGroup": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Radial arc group options",
+      "properties": {}
+    },
+    "oRadialRings": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Radial rings options",
+      "properties": {}
+    },
+    "oWindRose": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Wind rose options",
+      "properties": {
+        "sectors": {
+          "displayNameKey": "option.sectors",
+          "displayName": "Sectors",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oBeeswarmChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Beeswarm chart options",
+      "properties": {
+        "radius": {
+          "displayNameKey": "option.radius",
+          "displayName": "Radius",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oBoxPlotChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Box plot chart options",
+      "properties": {
+        "whisker": {
+          "displayNameKey": "option.whisker",
+          "displayName": "Whisker",
+          "type": {
+            "text": true
+          }
+        },
+        "outliers": {
+          "displayNameKey": "option.outliers",
+          "displayName": "Outliers",
+          "type": {
+            "bool": true
+          }
+        },
+        "orientation": {
+          "displayNameKey": "option.orientation",
+          "displayName": "Orientation",
+          "type": {
+            "enumeration": [
+              {
+                "value": "columns",
+                "displayNameKey": "value.columns",
+                "displayName": "Columns"
+              },
+              {
+                "value": "rows",
+                "displayNameKey": "value.rows",
+                "displayName": "Rows"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oBumpChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Bump chart options",
+      "properties": {
+        "order": {
+          "displayNameKey": "option.order",
+          "displayName": "Order",
+          "type": {
+            "enumeration": [
+              {
+                "value": "descending",
+                "displayNameKey": "value.descending",
+                "displayName": "Descending"
+              },
+              {
+                "value": "ascending",
+                "displayNameKey": "value.ascending",
+                "displayName": "Ascending"
+              }
+            ]
+          }
+        },
+        "series": {
+          "displayNameKey": "option.series",
+          "displayName": "Series",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oConnectedScatterChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Connected scatter chart options",
+      "properties": {
+        "arrows": {
+          "displayNameKey": "option.arrows",
+          "displayName": "Arrows",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    },
+    "oDivergingBarChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Diverging bar chart options",
+      "properties": {
+        "neutral": {
+          "displayNameKey": "option.neutral",
+          "displayName": "Neutral",
+          "type": {
+            "text": true
+          }
+        },
+        "percent": {
+          "displayNameKey": "option.percent",
+          "displayName": "Percent",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    },
+    "oDumbbellChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Dumbbell chart options",
+      "properties": {
+        "endMarker": {
+          "displayNameKey": "option.endMarker",
+          "displayName": "End marker",
+          "type": {
+            "enumeration": [
+              {
+                "value": "dot",
+                "displayNameKey": "value.dot",
+                "displayName": "Dot"
+              },
+              {
+                "value": "arrow",
+                "displayNameKey": "value.arrow",
+                "displayName": "Arrow"
+              }
+            ]
+          }
+        },
+        "orientation": {
+          "displayNameKey": "option.orientation",
+          "displayName": "Orientation",
+          "type": {
+            "enumeration": [
+              {
+                "value": "columns",
+                "displayNameKey": "value.columns",
+                "displayName": "Columns"
+              },
+              {
+                "value": "rows",
+                "displayNameKey": "value.rows",
+                "displayName": "Rows"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oEcdfChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "ECDF chart options",
+      "properties": {}
+    },
+    "oErrorBarChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Error bar chart options",
+      "properties": {
+        "reference": {
+          "displayNameKey": "option.reference",
+          "displayName": "Reference",
+          "type": {
+            "text": true
+          }
+        },
+        "orientation": {
+          "displayNameKey": "option.orientation",
+          "displayName": "Orientation",
+          "type": {
+            "enumeration": [
+              {
+                "value": "columns",
+                "displayNameKey": "value.columns",
+                "displayName": "Columns"
+              },
+              {
+                "value": "rows",
+                "displayNameKey": "value.rows",
+                "displayName": "Rows"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oHistogramChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Histogram chart options",
+      "properties": {
+        "cumulative": {
+          "displayNameKey": "option.cumulative",
+          "displayName": "Cumulative",
+          "type": {
+            "bool": true
+          }
+        },
+        "orientation": {
+          "displayNameKey": "option.orientation",
+          "displayName": "Orientation",
+          "type": {
+            "enumeration": [
+              {
+                "value": "columns",
+                "displayNameKey": "value.columns",
+                "displayName": "Columns"
+              },
+              {
+                "value": "rows",
+                "displayNameKey": "value.rows",
+                "displayName": "Rows"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oIntervalChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Interval chart options",
+      "properties": {
+        "axis": {
+          "displayNameKey": "option.axis",
+          "displayName": "Axis",
+          "type": {
+            "enumeration": [
+              {
+                "value": "number",
+                "displayNameKey": "value.number",
+                "displayName": "Number"
+              },
+              {
+                "value": "date",
+                "displayNameKey": "value.date",
+                "displayName": "Date"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oLollipopChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Lollipop chart options",
+      "properties": {
+        "orientation": {
+          "displayNameKey": "option.orientation",
+          "displayName": "Orientation",
+          "type": {
+            "enumeration": [
+              {
+                "value": "columns",
+                "displayNameKey": "value.columns",
+                "displayName": "Columns"
+              },
+              {
+                "value": "rows",
+                "displayNameKey": "value.rows",
+                "displayName": "Rows"
+              }
+            ]
+          }
+        },
+        "sort": {
+          "displayNameKey": "option.sort",
+          "displayName": "Sort",
+          "type": {
+            "enumeration": [
+              {
+                "value": "none",
+                "displayNameKey": "value.none",
+                "displayName": "None"
+              },
+              {
+                "value": "ascending",
+                "displayNameKey": "value.ascending",
+                "displayName": "Ascending"
+              },
+              {
+                "value": "descending",
+                "displayNameKey": "value.descending",
+                "displayName": "Descending"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oRidgelineChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Ridgeline chart options",
+      "properties": {
+        "bandwidth": {
+          "displayNameKey": "option.bandwidth",
+          "displayName": "Bandwidth",
+          "type": {
+            "text": true
+          }
+        },
+        "overlap": {
+          "displayNameKey": "option.overlap",
+          "displayName": "Overlap",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oSlopeChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Slope chart options",
+      "properties": {}
+    },
+    "oViolinChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Violin chart options",
+      "properties": {
+        "bandwidth": {
+          "displayNameKey": "option.bandwidth",
+          "displayName": "Bandwidth",
+          "type": {
+            "text": true
+          }
+        },
+        "quartiles": {
+          "displayNameKey": "option.quartiles",
+          "displayName": "Quartiles",
+          "type": {
+            "bool": true
+          }
+        },
+        "orientation": {
+          "displayNameKey": "option.orientation",
+          "displayName": "Orientation",
+          "type": {
+            "enumeration": [
+              {
+                "value": "columns",
+                "displayNameKey": "value.columns",
+                "displayName": "Columns"
+              },
+              {
+                "value": "rows",
+                "displayNameKey": "value.rows",
+                "displayName": "Rows"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oMarimekkoChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Marimekko chart options",
+      "properties": {}
+    },
+    "oParallelCoordinatesChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Parallel coordinates chart options",
+      "properties": {}
+    },
+    "oPolarLineChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Polar line chart options",
+      "properties": {
+        "period": {
+          "displayNameKey": "option.period",
+          "displayName": "Period",
+          "type": {
+            "text": true
+          }
+        },
+        "startAngle": {
+          "displayNameKey": "option.startAngle",
+          "displayName": "Start angle",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oPolarScatterChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Polar scatter chart options",
+      "properties": {
+        "period": {
+          "displayNameKey": "option.period",
+          "displayName": "Period",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oSquarifiedTreemap": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Squarified treemap options",
+      "properties": {
+        "depth": {
+          "displayNameKey": "option.depth",
+          "displayName": "Depth",
+          "type": {
+            "text": true
+          }
+        },
+        "rootId": {
+          "displayNameKey": "option.rootId",
+          "displayName": "Root id",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oSunburstChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Sunburst chart options",
+      "properties": {
+        "depth": {
+          "displayNameKey": "option.depth",
+          "displayName": "Depth",
+          "type": {
+            "text": true
+          }
+        },
+        "rootId": {
+          "displayNameKey": "option.rootId",
+          "displayName": "Root id",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oTreeChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Tree chart options",
+      "properties": {
+        "orientation": {
+          "displayNameKey": "option.orientation",
+          "displayName": "Orientation",
+          "type": {
+            "enumeration": [
+              {
+                "value": "horizontal",
+                "displayNameKey": "value.horizontal",
+                "displayName": "Horizontal"
+              },
+              {
+                "value": "vertical",
+                "displayNameKey": "value.vertical",
+                "displayName": "Vertical"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oWaffleChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Waffle chart options",
+      "properties": {
+        "cells": {
+          "displayNameKey": "option.cells",
+          "displayName": "Cells",
+          "type": {
+            "text": true
+          }
+        },
+        "columns": {
+          "displayNameKey": "option.columns",
+          "displayName": "Columns",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oChordRing": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Chord ring options",
+      "properties": {
+        "maxCategories": {
+          "displayNameKey": "option.maxCategories",
+          "displayName": "Max categories",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oSankeyChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Sankey chart options",
+      "properties": {}
+    },
+    "oContourChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Contour chart options",
+      "properties": {
+        "source": {
+          "displayNameKey": "option.source",
+          "displayName": "Source",
+          "type": {
+            "enumeration": [
+              {
+                "value": "points",
+                "displayNameKey": "value.points",
+                "displayName": "Points"
+              },
+              {
+                "value": "grid",
+                "displayNameKey": "value.grid",
+                "displayName": "Grid"
+              }
+            ]
+          }
+        },
+        "filled": {
+          "displayNameKey": "option.filled",
+          "displayName": "Filled",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    },
+    "oDelaunayChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Delaunay chart options",
+      "properties": {
+        "mesh": {
+          "displayNameKey": "option.mesh",
+          "displayName": "Mesh",
+          "type": {
+            "enumeration": [
+              {
+                "value": "delaunay",
+                "displayNameKey": "value.delaunay",
+                "displayName": "Delaunay"
+              },
+              {
+                "value": "voronoi",
+                "displayNameKey": "value.voronoi",
+                "displayName": "Voronoi"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "oDensityBinChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Density bin chart options",
+      "properties": {
+        "binShape": {
+          "displayNameKey": "option.binShape",
+          "displayName": "Bin shape",
+          "type": {
+            "enumeration": [
+              {
+                "value": "hexagon",
+                "displayNameKey": "value.hexagon",
+                "displayName": "Hexagon"
+              },
+              {
+                "value": "rect",
+                "displayNameKey": "value.rect",
+                "displayName": "Rect"
+              }
+            ]
+          }
+        },
+        "binSize": {
+          "displayNameKey": "option.binSize",
+          "displayName": "Bin size",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oNetworkChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Network chart options",
+      "properties": {
+        "iterations": {
+          "displayNameKey": "option.iterations",
+          "displayName": "Iterations",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    },
+    "oVectorFieldChart": {
+      "displayNameKey": "ui.card.options",
+      "displayName": "Vector field chart options",
+      "properties": {
+        "scale": {
+          "displayNameKey": "option.scale",
+          "displayName": "Scale",
+          "type": {
+            "text": true
+          }
+        }
+      }
+    }
+  },
+  "supportsHighlight": false,
+  "supportsLandingPage": true,
+  "supportsEmptyDataView": true,
+  "supportsMultiVisualSelection": true,
+  "supportsKeyboardFocus": true,
+  "privileges": []
+}

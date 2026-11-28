@@ -1,0 +1,21 @@
+{
+  "ui.landing.title": "Drop fields on Categories and Values",
+  "ui.landing.body": "Choose a chart in Format › Chart. Dimensions go to Categories and measures to Values, in the order the Chart card lists.",
+  "ui.missing": "Missing fields for {roles}.",
+  "ui.truncated": "Showing the first {count} rows; the query has more.",
+  "ui.well.categories": "Categories",
+  "ui.well.values": "Values",
+  "ui.card.chart": "Chart",
+  "ui.card.chartType": "Chart type",
+  "ui.card.mapping": "Fields",
+  "ui.card.options": "Chart options",
+  "ui.card.view": "View",
+  "ui.card.appearance": "Appearance",
+  "ui.appearance.ground": "Ground",
+  "ui.appearance.substrate": "Substrate",
+  "ui.appearance.mode": "Mode",
+  "ui.appearance.palette": "Palette",
+  "ui.default": "Default",
+  "ui.optional": "optional",
+  "ui.unassigned": "unassigned"
+}

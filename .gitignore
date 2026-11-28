@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# pbiviz output: the packaged visual, its build cache and the bundle analyser's report
+dist/
+.tmp/
+webpack.statistics.*.html
+webAccess.json
+
+# Harness and Playwright output (harness/build/ is unpacked from dist/*.pbiviz by scripts/harness.mjs)
+harness/build/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Coverage and logs
+coverage/
+*.log
+npm-debug.log*
+
+# Local environment and certificates
+.env
+.env.*
+*.pem
+*.pfx
+
+# Editors, OS and local code indexes
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+.codegraph/
+graphify-out/
