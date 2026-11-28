@@ -1,0 +1,20 @@
+{
+  "visual": {
+    "name": "silverpoint",
+    "displayName": "silverpoint",
+    "guid": "silverpointAC12CBF4272C4B4A9F852DBE1FAAA70B",
+    "visualClassName": "Visual",
+    "version": "0.1.0.0",
+    "description": "silverpoint charts — a hand-drawn, accessible chart library — in one visual: pick the chart, drop dimensions on Categories and measures on Values.",
+    "supportUrl": "https://github.com/ecrespo/silverpoint-powerbi/issues",
+    "gitHubUrl": "https://github.com/ecrespo/silverpoint-powerbi"
+  },
+  "apiVersion": "5.11.1",
+  "author": { "name": "Ernesto Crespo", "email": "ecrespo@gmail.com" },
+  "assets": { "icon": "assets/icon.png" },
+  "externalJS": null,
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": null,
+  "stringResources": ["stringResources/en-US/resources.resjson", "stringResources/es-ES/resources.resjson"]
+}

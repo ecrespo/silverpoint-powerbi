@@ -1,0 +1,10 @@
+{
+  "metadata": { "columns": [], "objects": { "chart": { "chartType": "bar-chart" }, "view": { "title": "Sales by region" } } },
+  "table": {
+    "columns": [
+      { "displayName": "Region", "queryName": "t.Region", "roles": { "categories": true }, "rolesIndex": { "categories": [0] } },
+      { "displayName": "Sum of Sales", "queryName": "Sum(t.Sales)", "roles": { "values": true }, "rolesIndex": { "values": [0] } }
+    ],
+    "rows": [["East", 12], ["West", 9], ["North", 15], ["South", 7]]
+  }
+}

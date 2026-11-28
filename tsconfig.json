@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "allowJs": false,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "target": "es2020",
+    "sourceMap": true,
+    "outDir": "./.tmp/build/",
+    "moduleResolution": "bundler",
+    "module": "esnext",
+    "declaration": false,
+    "skipLibCheck": true,
+    "strict": false,
+    "noImplicitAny": true,
+    "lib": ["es2020", "dom", "dom.iterable"]
+  },
+  "files": ["./src/visual.ts"],
+  "exclude": ["node_modules", "templates"]
+}

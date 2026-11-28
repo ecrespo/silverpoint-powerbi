@@ -1,0 +1,11 @@
+{
+  "metadata": { "columns": [], "segment": {}, "objects": { "chart": { "chartType": "line-chart" }, "oLineChart": { "curve": "step" } } },
+  "table": {
+    "columns": [
+      { "displayName": "Month", "queryName": "t.Month", "roles": { "categories": true }, "rolesIndex": { "categories": [0] } },
+      { "displayName": "Visits", "queryName": "Sum(t.Visits)", "roles": { "values": true }, "rolesIndex": { "values": [0] } },
+      { "displayName": "Baseline", "queryName": "Sum(t.Baseline)", "roles": { "values": true }, "rolesIndex": { "values": [1] } }
+    ],
+    "rows": [["Jan", 10, 8], ["Feb", 14, 9], ["Mar", 11, 10], ["Apr", 19, 12]]
+  }
+}
