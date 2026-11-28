@@ -1,5 +1,6 @@
 # PBI-T-10: a tag vX.Y.Z on a commit of main packages the visual (with the certification audit),
-# runs every CI check against that package, and attaches the .pbiviz to the GitHub release.
+# runs every CI check against that package, and attaches the .pbiviz (and samples/*.pbix, when
+# committed) to the GitHub release.
 #   git checkout main && git pull && git tag v0.1.0 && git push origin v0.1.0
 name: release
 
@@ -51,7 +52,10 @@ jobs:
           silverpoint visual for Power BI, drawing with silverpoint ${line} (\`@silverpoint/embed\` ${engine}, the \`full\` build).
 
           Import the attached \`.pbiviz\` in Power BI: *Visualizations → … → Import a visual from a file*.
+          The sample report, when attached, is \`silverpoint-sample.pbix\` (\`samples/README.md\`).
           Passed: \`pbiviz package --certification-audit\` (no external requests), eslint-plugin-powerbi-visuals,
           the unit and harness tests, and silverpoint's conformance kit against the engine inside the package.
           EOF
-          gh release create "$GITHUB_REF_NAME" dist/*.pbiviz --title "$GITHUB_REF_NAME" --notes-file notes.md --verify-tag
+          # PBI-T-10: the sample report travels with the visual once it is committed (samples/README.md).
+          shopt -s nullglob
+          gh release create "$GITHUB_REF_NAME" dist/*.pbiviz samples/*.pbix --title "$GITHUB_REF_NAME" --notes-file notes.md --verify-tag

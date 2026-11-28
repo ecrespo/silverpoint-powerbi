@@ -18,6 +18,10 @@ Draws with **silverpoint 0.10** (`@silverpoint/embed` 0.10.1, the `full` build w
 4. *Chart options*, *View* (title, description, data table) and *Appearance* (ground, substrate, mode,
    palette; *Default* follows the report theme) complete the format pane.
 
+A sample report, three pages over three small CSV files (bar, line over dates, parallel
+coordinates), is in [`samples/`](samples/README.md): its data, the field-by-field walkthrough, and
+`silverpoint-sample.pbix` once built in Power BI Desktop.
+
 The chart reads by keyboard (focus it, then the arrow keys), draws in the precision mode under high
 contrast, and — for a chart with one dimension — selects the row of the chosen item, so other visuals
 cross-highlight; a click on the background clears it. When the report's query returns more rows than
@@ -25,9 +29,10 @@ the visual asks for (10,000), a notice says how many are drawn. English and Span
 
 ## Status
 
-`0.1.0`, not yet released. Implemented and tested: PBI-REQ-001..PBI-REQ-014 (ledger in
-[`specs/tasks.md`](specs/tasks.md)). Open: PBI-T-02's half in Power BI Desktop and the service
-([`specs/poc.md`](specs/poc.md)), and PBI-T-10 (a sample `.pbix`, the `v0.1.0` release).
+`0.1.0`, [released](https://github.com/ecrespo/silverpoint-powerbi/releases/tag/v0.1.0). Implemented and tested: PBI-REQ-001..PBI-REQ-014 (ledger in
+[`specs/tasks.md`](specs/tasks.md)). `v0.1.0` is released with the `.pbiviz`. Open: PBI-T-02's half in Power BI Desktop and the service
+([`specs/poc.md`](specs/poc.md)), and saving the sample report as `.pbix` in Power BI Desktop
+([`samples/README.md`](samples/README.md)).
 
 ## Development
 
@@ -76,6 +81,7 @@ runs every CI check, packages with the certification audit and creates the GitHu
 | `vendor/` | the pinned engine, host catalog, conformance cases and `integrity.json`, written by `scripts/vendor.mjs` |
 | `locales/` | the visual's English strings (`en.ui.json`) and every Spanish string (`es.json`) |
 | `harness/`, `test/e2e/` | the fake host, recorded data views and the Playwright tests |
+| `samples/` | the sample report: `samples.json`, its CSV data and the walkthrough (`test/samples.test.ts`) |
 | `specs/` | constitution, PRD, technical design, tasks, PoC |
 
 Spanish strings for the catalog live in `locales/es.json`; a test fails when a catalog key has none.
